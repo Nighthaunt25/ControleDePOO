@@ -17,9 +17,7 @@ public class DirectionClinique {
     }
 
     public void recruter(PersonnelMedical p) {
-        System.out.println(p);
         this.PersonnelMedical.add(p);
-        System.out.println(this.PersonnelMedical);
     };
 
     public Integer calculerMasseSalariale() {
@@ -35,7 +33,7 @@ public class DirectionClinique {
         for (int i = 0; i < this.PersonnelMedical.size(); i++) {
             masseSalariale += this.PersonnelMedical.get(i).calculerSalaireMensuel();
         }
-        return (masseSalariale * 100) / tauxChargesPatronales;
+        return masseSalariale * (tauxChargesPatronales/100);
     }
 
     public void auditerCertifications() {
