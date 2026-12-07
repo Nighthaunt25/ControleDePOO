@@ -18,6 +18,12 @@ public abstract class PersonnelMedical implements Certifiable {
         this.badgeAcces = new BadgeAcces();
         effectifTotal += 1;
     }
+    public Boolean verifierConformite(){
+        return true;
+    }
+    public void renouvelerCertification(){
+        System.out.println("");
+    }
     public PersonnelMedical (String matricule, String nom, Integer heuresTravaillées){
         this.matricule = matricule;
         this.nom = nom;

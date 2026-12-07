@@ -19,8 +19,8 @@ public class Infirmier extends PersonnelMedical implements Certifiable {
     public Boolean verifierConformite(){
         return true;
     }
-    public Boolean renouvelerCertification(){
-        return true;
+    public void renouvelerCertification(){
+        System.out.println("infirmier renouveler");
     }
 
     public void setGrade(Integer value){

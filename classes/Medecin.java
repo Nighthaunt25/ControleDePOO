@@ -19,6 +19,8 @@ public class Medecin extends PersonnelMedical implements Prescripteur {
         this.specialite = specialite;
         this.tauxHoraire = taux;
     }
+    
+    @Override 
     public Boolean verifierConformite(){
         if (heuresTravaillées <= 220) {
             return true;
@@ -26,8 +28,10 @@ public class Medecin extends PersonnelMedical implements Prescripteur {
             return false;
         }
     }
-    public Boolean renouvelerCertification(){
-        return true;
+
+    @Override 
+    public void renouvelerCertification(){
+        System.out.println("medecin renouveller");
     }
     public String[] emettreOrdonnance(String nomPatient, String medicament){
         String[] ordonance = {nomPatient, medicament};

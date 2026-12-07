@@ -6,5 +6,6 @@ package interfaces;
 public interface Certifiable {
 
     public Boolean verifierConformite();
-    public Boolean renouvelerCertification();
+
+    public void renouvelerCertification();
 }
